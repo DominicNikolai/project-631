@@ -1,0 +1,161 @@
+---
+// No JS dependencies needed for this pen
+---
+
+<style is:global>
+  @import url('https://fonts.googleapis.com/css2?family=Rota:wght@400;700&display=swap');
+
+  *,
+  *::before,
+  *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    background: linear-gradient(221deg, #ffeff6, #727bb6 73%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+</style>
+
+<style>
+  .container {
+    width: 41vmin;
+    height: 56vmin;
+    background-color: white;
+    box-shadow: -4vmin 4vmin 5vmin #3b05208f;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .frame {
+    height: 100%;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .circle {
+    width: 27vmin;
+    height: 27vmin;
+    border-radius: 50%;
+    background: radial-gradient(circle at 80% 70%, #2c63cd, #214bc2);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    overflow: hidden;
+    box-shadow: inset -4vmin 0vmin 6vmin #ffdfdf;
+  }
+
+  .circle__inner {
+    border-radius: 50%;
+    position: absolute;
+    top: -68%;
+    left: 6%;
+    filter: blur(1vmin);
+    transform: rotate(349deg);
+    width: 37vmin;
+    height: 35vmin;
+    background: radial-gradient(circle at 83% 97%, #3754c0 7%, #2c63cd 59%);
+    box-shadow:
+      inset 7vmin 6vmin 6vmin rgba(255, 232, 253, 0.8),
+      inset 8vmin 12vmin 6vmin rgba(218, 236, 247, 0.78),
+      inset -0vmin -1vmin 2vmin #ff4129,
+      3vmin 2vmin 2vmin #ffd0e3,
+      0vmin 0vmin 5vmin rgba(222, 246, 253, 1),
+      0vmin 0vmin 10vmin rgba(222, 246, 253, 1);
+  }
+
+  .circle--bg {
+    transform: scale(3) translate(-20%, -17%) rotate(292deg);
+  }
+
+  .text-container {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 1vmin;
+    font-family: 'Rota', sans-serif;
+  }
+
+  .text {
+    padding: 2.2vmin;
+    color: #d1e3ff;
+  }
+
+  .text--top-left {
+    position: absolute;
+    top: 0;
+  }
+
+  .text--top-left span {
+    display: block;
+  }
+
+  .text--top-left span:nth-child(1) {
+    font-weight: bold;
+    font-size: 1.2vmin;
+  }
+
+  .text--bottom-left {
+    position: absolute;
+    bottom: 0;
+  }
+
+  .text--bottom-right {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    transform: rotate(-90deg);
+    transform-origin: top;
+    padding-left: 1.5vmin;
+  }
+
+  .text--bottom-right span::after {
+    content: "";
+    position: absolute;
+    width: 5vmin;
+    height: 0.1vmin;
+    background-color: rgba(209, 227, 255, 0.61);
+    top: 51%;
+    right: -35%;
+  }
+
+  @media screen and (max-width: 767px) {
+    .container {
+      transform: scale(1.8);
+    }
+  }
+</style>
+
+<div class="container">
+  <div class="frame">
+    <div class="circle circle--bg">
+      <div class="circle__inner"></div>
+    </div>
+
+    <div class="circle circle--main">
+      <div class="circle__inner"></div>
+    </div>
+
+  </div>
+  <div class="text-container">
+    <div class="text text--top-left">
+      <span>Universal</span>
+      <span>CSS Graphic design</span>
+    </div>
+    <div class="text text--bottom-left">
+      <span>@tiantsoa_sh</span>
+    </div>
+    <div class="text text--bottom-right">
+      <span>Radial gradient</span>
+    </div>
+  </div>
+</div>
